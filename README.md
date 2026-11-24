@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Tewan Prathumrat 👋</h1>
+<h1 align="center">Hi, I'm Tewan Prathumrat (Fluke) 👋</h1>
 <h3 align="center">Web Developer · Frontend / Full-Stack</h3>
 
 <p align="center">
@@ -11,8 +11,8 @@
 
 ### 🚀 About me
 
-- 🎓 Final-year **Digital Technology and Innovation** student at **Southeast Asia University**
-- 💻 I build web apps with **Next.js + TypeScript** on the frontend and **Go** on the backend, and deploy them on **Vercel**
+- 🎓 **Digital Technology and Innovation** student at **Southeast Asia University**
+- 💻 I build web apps with **Next.js** and **TypeScript**, and deploy them on **Vercel**
 - 🤖 Interned as an **AI Engineer at BOTNOI Group** (May – Jul 2026), building AI chatbots with the company's in-house tools
 - 🔎 Looking for a **junior web developer** role
 
