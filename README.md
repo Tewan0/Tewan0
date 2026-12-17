@@ -1,5 +1,8 @@
-<h1 align="center">Hi, I'm Tewan Prathumrat (Fluke) 👋</h1>
-<h3 align="center">Web Developer · Frontend / Full-Stack</h3>
+<h1 align="center">Hi, I'm Fluke 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=Web+Developer+%7C+Frontend+%2F+Full-Stack;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Building+Web+Apps+with+AI-Assisted+Coding" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="mailto:nawutse7878@gmail.com"><img src="https://img.shields.io/badge/Email-nawutse7878%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -9,29 +12,30 @@
 
 ---
 
-### 🚀 About me
+## ⚡ About me
 
+- 🇹🇭 Based in **Bangkok, Thailand**
 - 🎓 **Digital Technology and Innovation** student at **Southeast Asia University**
+- 🧠 Focus: **Next.js • React • TypeScript • AI-Assisted Coding**
 - 💻 I build web apps with **Next.js** and **TypeScript**, and deploy them on **Vercel**
 - 🤖 Interned as an **AI Engineer at BOTNOI Group** (May – Jul 2026), building AI chatbots with the company's in-house tools
-- 🔎 Looking for a **junior web developer** role
+- 🔎 Looking for a **Junior Web Developer** role
 
 ---
 
-### 🛠️ Tech stack
+## 🧰 Tech stack
 
-| | |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,go,html,css,py" alt="languages" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="frontend" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=go" alt="go" /> Fiber · REST API · GORM · Drizzle ORM |
-| **Database** | <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,mysql" alt="databases" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=react,flutter" alt="mobile" /> React Native (Expo), Flutter |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode" alt="tools" /> |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,nextjs,react,tailwind,postgres,supabase,firebase,mysql,git,github,vercel,vscode&perline=8" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <code>Drizzle ORM</code> · <code>REST API</code> · <code>AI-Assisted Coding</code>
+</p>
 
 ---
 
-### 📌 Featured projects
+## 📌 Featured projects
 
 #### 🍜 [ScanSip](https://github.com/Tewan0/project_scansip) — QR Ordering & Restaurant Management · [Live demo](https://project-scansip.vercel.app)
 `Next.js 16` `React 19` `TypeScript` `Supabase` `Drizzle ORM` `Tailwind CSS` `Gemini API`
@@ -55,7 +59,7 @@
 
 ---
 
-### 📊 GitHub stats
+## 📊 GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tewan0&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
