@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fluke 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=Web+Developer+%7C+Frontend+%2F+Full-Stack;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Building+Web+Apps+with+AI-Assisted+Coding" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=37BEE8&center=true&vCenter=true&width=680&lines=Web+Developer+%7C+Frontend+%2F+Full-Stack;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Building+Web+Apps+with+AI-Assisted+Coding" alt="Typing SVG" />
 </p>
 
 <p align="center">
