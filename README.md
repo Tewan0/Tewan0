@@ -17,7 +17,6 @@
 - 🇹🇭 Based in **Bangkok, Thailand**
 - 🎓 **Digital Technology and Innovation** student at **Southeast Asia University**
 - 🧠 Focus: **Next.js • React • TypeScript • AI-Assisted Coding**
-- 💻 I build web apps with **Next.js** and **TypeScript**, and deploy them on **Vercel**
 - 🤖 Interned as an **AI Engineer at BOTNOI Group** (May – Jul 2026), building AI chatbots with the company's in-house tools
 - 🔎 Looking for a **Junior Web Developer** role
 
